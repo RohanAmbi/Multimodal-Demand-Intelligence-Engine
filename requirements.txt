@@ -1,0 +1,35 @@
+# Full environment: training, dashboard, tracking and tests (Python 3.13).
+# The Docker inference image uses the smaller requirements-api.txt.
+# Versions are the ones the published results were produced with.
+
+# core
+numpy==2.2.5
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.1.2
+joblib==1.4.2
+
+# multimodal embeddings (CPU builds are enough; image encoding is the slow step)
+torch==2.9.1
+torchvision==0.24.1
+pillow==12.3.0
+sentence-transformers==5.2.0
+
+# data download (Kaggle credentials in ~/.kaggle/.env: KAGGLE_USERNAME, KAGGLE_KEY)
+kaggle==1.8.2
+python-dotenv==1.2.3
+
+# explainability, tracking, dashboard
+shap==0.52.0
+mlflow==3.18.0
+streamlit==1.67.0
+altair==6.3.0
+
+# inference API
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+pydantic>=2.11.9,<3
+
+# tests
+pytest==9.2.0
+httpx==0.28.1

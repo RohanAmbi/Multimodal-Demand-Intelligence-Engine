@@ -30,6 +30,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException
 
+from config import config
 from src.api.predictor import DemandPredictor
 from src.api.schemas import (
     BatchPredictRequest,
@@ -74,11 +75,14 @@ app = FastAPI(
     response_model=HealthResponse,
 )
 def health() -> HealthResponse:
+    # Paths relative to the project root: a public health check should not
+    # reveal the server's directory layout.
+    root = config.paths.project_root
     return HealthResponse(
         status="ok" if predictor.is_ready else "loading",
         model_loaded=predictor.is_ready,
-        preprocessor_path=str(predictor.preprocessor_path),
-        model_path=str(predictor.model_path),
+        preprocessor_path=predictor.preprocessor_path.relative_to(root).as_posix(),
+        model_path=predictor.model_path.relative_to(root).as_posix(),
     )
 
 

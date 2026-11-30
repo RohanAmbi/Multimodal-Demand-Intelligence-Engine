@@ -53,6 +53,7 @@ from xgboost import XGBRegressor
 
 from config import config
 from src.utils.logger import logger
+from src.utils.tracking import tracked_run
 
 
 class DemandModel:
@@ -1619,6 +1620,14 @@ class DemandModel:
             "Saved demand_preprocessor.pkl and demand_xgboost.pkl"
         )
 
+        # Experiment tracking (MLflow). A no-op when MLflow is not
+        # installed, so training never depends on it.
+        self.track_experiment(
+            best_params,
+            results_df,
+            final_metrics,
+        )
+
         logger.info("=" * 60)
         logger.info(
             "PART 2 COMPLETED SUCCESSFULLY"
@@ -1630,6 +1639,78 @@ class DemandModel:
             results_df,
             final_metrics,
         )
+
+    # ------------------------------------------------------------------
+    # Experiment tracking
+    # ------------------------------------------------------------------
+
+    def track_experiment(
+        self,
+        best_params: dict,
+        results_df: pd.DataFrame,
+        final_metrics: dict,
+    ) -> None:
+        """
+        Log the search and the final model to MLflow (./mlruns).
+
+        One run per hyperparameter candidate (its mean CV scores), so the
+        MLflow UI can compare them, plus one "final" run with the winner's
+        parameters, train / CV / locked-test metrics and the saved files.
+
+        Beginner note:
+        Browse the runs with:  mlflow ui --backend-store-uri ./mlruns
+        """
+
+        experiment = "Demand Model"
+
+        for row in results_df.to_dict("records"):
+            with tracked_run(
+                f"demand-candidate-{int(row['candidate'])}",
+                experiment=experiment,
+                tags={"stage": "cv-search"},
+            ) as run:
+                run.log_params(
+                    {key: row[key] for key in best_params}
+                )
+                run.log_metrics(
+                    {
+                        key: value
+                        for key, value in row.items()
+                        if key.startswith("mean_cv_")
+                    }
+                )
+
+        with tracked_run(
+            "demand-xgboost-final",
+            experiment=experiment,
+            tags={
+                "stage": "final",
+                "target": "potential_demand",
+            },
+        ) as run:
+            run.log_params(
+                {
+                    **best_params,
+                    "train_weeks": "1-85",
+                    "locked_test_weeks": "86-104",
+                    "cv": "expanding window, 3 folds",
+                }
+            )
+            run.log_metrics(
+                {
+                    f"{split}_{metric}": value
+                    for split, metrics in final_metrics.items()
+                    for metric, value in metrics.items()
+                }
+            )
+            for name in (
+                "xgboost_split_metrics.json",
+                "best_xgboost_params.json",
+                "xgboost_cv_results.csv",
+                "demand_xgboost.pkl",
+                "demand_preprocessor.pkl",
+            ):
+                run.log_artifact(self.output_dir / name)
 
 
 if __name__ == "__main__":

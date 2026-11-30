@@ -169,7 +169,9 @@ class ProjectSetup:
         # Build the expected dataset paths from config.py.
         image_directory = self.paths.raw_data / config.dataset.image_folder
 
-        metadata_file = self.paths.raw_data / config.dataset.metadata_file
+        # The raw Kaggle metadata is styles.csv; filtered_styles.csv is a
+        # processed output and lives in data/processed/, not data/raw/.
+        metadata_file = self.paths.raw_data / config.dataset.raw_metadata_file
 
         # -------------------------------------------------------------
         # Check images directory
