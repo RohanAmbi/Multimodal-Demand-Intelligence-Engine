@@ -55,17 +55,17 @@ def load_predictor() -> DemandPredictor:
     return predictor
 
 
-@st.cache_data
+@st.cache_data(ttl=config.dashboard.refresh_interval)  # picks up re-run results within a minute
 def read_csv(path: Path) -> pd.DataFrame | None:
     return pd.read_csv(path) if path.exists() else None
 
 
-@st.cache_data
+@st.cache_data(ttl=config.dashboard.refresh_interval)  # picks up re-run results within a minute
 def read_json(path: Path) -> dict | None:
     return json.loads(path.read_text()) if path.exists() else None
 
 
-@st.cache_data
+@st.cache_data(ttl=config.dashboard.refresh_interval)  # picks up re-run results within a minute
 def read_pickle(path: Path):
     return joblib.load(path) if path.exists() else None
 
@@ -102,19 +102,19 @@ with tabs[0]:
     c1, c2, c3, c4 = st.columns(4)
     if test_metrics:
         c1.metric("articleType recovery (locked test)", f"{test_metrics['accuracy']:.1%}",
-                  f"macro F1 {test_metrics['macro_f1']:.3f}", delta_color="off")
+                  f"macro F1 {test_metrics['macro_f1']:.3f}", delta_color="off", delta_arrow="off")
     if split:
         c2.metric("Demand model R² (weeks 86-104)", f"{split['test']['r2']:.3f}",
-                  f"MAE {split['test']['mae']:.1f} units/week", delta_color="off")
+                  f"MAE {split['test']['mae']:.1f} units/week", delta_color="off", delta_arrow="off")
     if elasticity is not None:
         corr = np.corrcoef(elasticity["median_elasticity"], elasticity["true_median_elasticity"])[0, 1]
         c3.metric("Elasticity recovery vs truth", f"r = {corr:.3f}",
-                  f"MAE {elasticity['mae_absolute_error'].iloc[0]:.3f}", delta_color="off")
+                  f"MAE {elasticity['mae_absolute_error'].iloc[0]:.3f}", delta_color="off", delta_arrow="off")
     if attrs is not None:
         fused = attrs[attrs.modality == "fused"].set_index("attribute")
         if "baseColour" in fused.index:
             c4.metric("Colour recovery (fused)", f"{fused.loc['baseColour', 'accuracy']:.1%}",
-                      f"baseline {fused.loc['baseColour', 'majority_baseline_accuracy']:.1%}", delta_color="off")
+                      f"baseline {fused.loc['baseColour', 'majority_baseline_accuracy']:.1%}", delta_color="off", delta_arrow="off")
 
     st.subheader("Pipeline")
     st.code(

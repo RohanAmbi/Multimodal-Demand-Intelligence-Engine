@@ -31,7 +31,7 @@ Method (per attribute, per modality)
 4. XGBoost multiclass with early stopping on a validation slice of the
    training rows (never the test rows).
 5. Locked-test accuracy and macro F1, next to a majority-class baseline, so a
-   high accuracy on an imbalanced label (usage is ~79% Casual) is not mistaken
+   high accuracy on an imbalanced label (usage is ~78% Casual) is not mistaken
    for skill.
 
 Outputs (data/processed/recovery/attributes/)
