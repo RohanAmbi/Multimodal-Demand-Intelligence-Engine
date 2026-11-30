@@ -1,0 +1,21 @@
+encoded_feature,feature_value,shap_value,business_feature,abs_shap,product_id,articleType,simulation_week,predicted_demand,actual_potential_demand
+numeric__christmas_flag,0.0,37.305878,christmas_flag,37.305878,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Handbags,0.0,26.015533,articleType,26.015533,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Kurtas,0.0,17.049784,articleType,17.049784,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Flats,0.0,11.08697,articleType,11.08697,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Briefs,0.0,10.069321,articleType,10.069321,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Socks,0.0,-10.016511,articleType,10.016511,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Belts,0.0,-8.8176985,articleType,8.8176985,6985,Tshirts,88,162.7387237548828,59.0
+categorical__catalog_season_Winter,0.0,8.284903,catalog_season,8.284903,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Sports Shoes,0.0,-7.7082386,articleType,7.7082386,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Jeans,0.0,-7.644614,articleType,7.644614,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Heels,0.0,-7.4355917,articleType,7.4355917,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Formal Shoes,0.0,6.806028,articleType,6.806028,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Wallets,0.0,6.3262444,articleType,6.3262444,6985,Tshirts,88,162.7387237548828,59.0
+numeric__base_price,31.7,-5.7880225,base_price,5.7880225,6985,Tshirts,88,162.7387237548828,59.0
+categorical__gender_Girls,0.0,-5.5752063,gender,5.5752063,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Shirts,0.0,-4.665362,articleType,4.665362,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Watches,0.0,-4.417652,articleType,4.417652,6985,Tshirts,88,162.7387237548828,59.0
+categorical__articleType_Trousers,0.0,-4.341448,articleType,4.341448,6985,Tshirts,88,162.7387237548828,59.0
+categorical__catalog_season_Spring,0.0,3.9766145,catalog_season,3.9766145,6985,Tshirts,88,162.7387237548828,59.0
+categorical__current_season_Winter,0.0,3.5583177,current_season,3.5583177,6985,Tshirts,88,162.7387237548828,59.0

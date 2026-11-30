@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Secrets (Kaggle credentials live in ~/.kaggle/.env, never in the repo)
+.env
+kaggle.json
+
+# Private documents (project brief, daily log, resume)
+*.docx
+*.pdf
+DAILY_LOG*.txt
+
+# Large or re-creatable data
+# - data/raw: Kaggle Fashion Product Images (44k images; download with src/data/download_dataset.py)
+# - embeddings: >100 MB .npz files (GitHub's hard limit); rebuild with the encoders
+# - synthetic panel: rebuild with src/simulation/retail_simulator.py (seeded)
+data/raw/
+data/interim/
+data/embeddings/
+*.npz
+data/synthetic/*.csv
+
+# Run outputs
+logs/
+mlruns/
+mlflow.db
+reports/figures/*.png
+
+# Editors / tools
+.cursor/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+    "subsample": 0.8,
+    "reg_lambda": 10.0,
+    "n_estimators": 250,
+    "min_child_weight": 5,
+    "max_depth": 7,
+    "learning_rate": 0.1,
+    "colsample_bytree": 0.9
+}

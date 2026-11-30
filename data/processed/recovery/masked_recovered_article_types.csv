@@ -1,0 +1,101 @@
+id,true_articleType,predicted_articleType,confidence,correct
+10013,Tshirts,Tshirts,0.9997862,True
+10274,Formal Shoes,Formal Shoes,0.91551024,True
+10879,Tshirts,Tshirts,0.9997663,True
+11350,Jeans,Jeans,0.9982333,True
+11432,Tops,Tops,0.9980433,True
+12284,Shirts,Shirts,0.98995763,True
+12599,Tshirts,Tshirts,0.99929845,True
+13856,Shirts,Shirts,0.9994937,True
+14047,Shirts,Shirts,0.99907136,True
+15340,Shorts,Shorts,0.9968341,True
+15716,Sports Shoes,Sports Shoes,0.97920346,True
+15838,Kurtas,Kurtas,0.9992467,True
+16491,Tshirts,Tshirts,0.9997961,True
+16781,Watches,Watches,0.99882346,True
+17190,Shirts,Shirts,0.99921703,True
+17772,Belts,Belts,0.9872471,True
+17987,Belts,Belts,0.92198503,True
+18345,Socks,Socks,0.99557036,True
+18651,Sandals,Sandals,0.68902254,True
+18927,Tshirts,Tshirts,0.9994867,True
+19126,Flip Flops,Flip Flops,0.9524194,True
+19912,Backpacks,Backpacks,0.9912587,True
+20111,Kurtas,Kurtas,0.999474,True
+20123,Shirts,Shirts,0.94908196,True
+20807,Sports Shoes,Sports Shoes,0.9981351,True
+21285,Sunglasses,Sunglasses,0.99887246,True
+21925,Kurtas,Kurtas,0.99950397,True
+22382,Shirts,Shirts,0.99969685,True
+22539,Heels,Heels,0.9824583,True
+2371,Casual Shoes,Casual Shoes,0.98105556,True
+23734,Sunglasses,Sunglasses,0.9988257,True
+24410,Sports Shoes,Sports Shoes,0.9951865,True
+24742,Handbags,Handbags,0.9998276,True
+25042,Tshirts,Tshirts,0.9984048,True
+25265,Handbags,Handbags,0.9997464,True
+25398,Handbags,Handbags,0.9996294,True
+2715,Tops,Tshirts,0.5520161,False
+27903,Trousers,Trousers,0.99589074,True
+28062,Briefs,Briefs,0.9993387,True
+28197,Sunglasses,Sunglasses,0.99902904,True
+28899,Briefs,Briefs,0.99873847,True
+29055,Tshirts,Tshirts,0.99976104,True
+30920,Trousers,Trousers,0.6972275,True
+31057,Shorts,Shorts,0.99342805,True
+31102,Tshirts,Tshirts,0.999479,True
+31959,Sports Shoes,Sports Shoes,0.9962949,True
+32320,Watches,Watches,0.9996817,True
+32538,Perfume and Body Mist,Perfume and Body Mist,0.9981546,True
+33553,Shirts,Shirts,0.9977471,True
+33899,Watches,Watches,0.9994609,True
+34224,Tshirts,Tshirts,0.99919003,True
+34328,Tshirts,Tshirts,0.99919945,True
+34382,Tshirts,Tshirts,0.9997427,True
+35229,Formal Shoes,Formal Shoes,0.9711358,True
+3545,Casual Shoes,Casual Shoes,0.9947919,True
+37950,Socks,Socks,0.99937457,True
+39193,Heels,Heels,0.9935808,True
+39489,Backpacks,Backpacks,0.99969435,True
+39586,Heels,Heels,0.99785656,True
+40136,Tshirts,Tshirts,0.9977003,True
+40564,Watches,Watches,0.99946743,True
+41454,Casual Shoes,Casual Shoes,0.94946957,True
+4156,Sports Shoes,Sports Shoes,0.99571544,True
+41979,Tshirts,Tshirts,0.9979399,True
+4199,Tshirts,Tshirts,0.99705637,True
+43189,Watches,Watches,0.9996093,True
+4440,Casual Shoes,Casual Shoes,0.9980718,True
+44799,Tops,Tops,0.99910694,True
+44927,Tshirts,Tshirts,0.99922204,True
+45561,Tops,Tops,0.986648,True
+46095,Flip Flops,Flip Flops,0.9965585,True
+46099,Casual Shoes,Casual Shoes,0.577652,True
+4652,Sandals,Sandals,0.97775424,True
+47136,Handbags,Handbags,0.99886394,True
+4728,Tshirts,Tshirts,0.99789304,True
+47599,Flats,Heels,0.93575025,False
+48166,Wallets,Wallets,0.98527294,True
+49506,Casual Shoes,Casual Shoes,0.9993581,True
+49606,Heels,Heels,0.9945082,True
+49773,Kurtas,Kurtas,0.9993074,True
+49869,Watches,Watches,0.99946517,True
+50825,Wallets,Wallets,0.9992162,True
+51771,Wallets,Wallets,0.99948657,True
+53784,Shirts,Shirts,0.98838264,True
+5398,Sports Shoes,Sports Shoes,0.97290796,True
+54031,Handbags,Handbags,0.99535996,True
+5416,Tshirts,Tshirts,0.9681028,True
+56394,Perfume and Body Mist,Perfume and Body Mist,0.9984102,True
+56753,Tshirts,Tshirts,0.9996001,True
+57475,Sandals,Sandals,0.99668235,True
+58418,Jeans,Jeans,0.9988531,True
+59247,Watches,Watches,0.99946386,True
+59361,Kurtas,Kurtas,0.9993414,True
+59898,Tops,Tops,0.99744666,True
+6048,Shirts,Shirts,0.9848726,True
+7262,Casual Shoes,Casual Shoes,0.4824086,True
+7367,Casual Shoes,Casual Shoes,0.91998017,True
+7473,Tshirts,Tshirts,0.9996433,True
+8209,Tshirts,Tshirts,0.9995732,True
+9103,Flip Flops,Flip Flops,0.985136,True

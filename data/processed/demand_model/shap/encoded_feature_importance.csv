@@ -1,0 +1,41 @@
+encoded_feature,mean_abs_shap,importance_pct
+numeric__christmas_flag,37.50406,15.962418
+categorical__articleType_Handbags,26.088366,11.103689
+categorical__articleType_Kurtas,14.61548,6.2206173
+categorical__articleType_Briefs,9.353083,3.980844
+numeric__relative_price,9.297372,3.9571326
+categorical__articleType_Formal Shoes,9.115241,3.8796146
+categorical__articleType_Socks,8.981795,3.8228176
+categorical__articleType_Flats,8.602987,3.6615896
+categorical__articleType_Jeans,8.311382,3.5374773
+categorical__catalog_season_Winter,7.7661104,3.3054
+categorical__articleType_Sports Shoes,7.1461124,3.041517
+numeric__base_price,6.5856056,2.802955
+categorical__articleType_Belts,6.545025,2.7856832
+categorical__articleType_Heels,6.505345,2.7687945
+categorical__articleType_Wallets,6.308145,2.6848626
+categorical__articleType_Sunglasses,6.269353,2.6683521
+categorical__articleType_Shorts,6.0393705,2.5704672
+categorical__articleType_Trousers,5.5694985,2.3704813
+categorical__catalog_season_Spring,4.8405337,2.0602202
+categorical__articleType_Shirts,3.8248775,1.6279383
+categorical__articleType_Watches,3.50841,1.4932439
+categorical__current_season_Winter,3.1552887,1.342949
+categorical__gender_Girls,2.8443134,1.2105922
+categorical__articleType_Flip Flops,2.8394628,1.2085277
+categorical__articleType_Perfume and Body Mist,2.73477,1.1639686
+categorical__current_season_Summer,2.1681354,0.9227984
+categorical__current_season_Spring,2.0574827,0.8757025
+categorical__gender_Women,1.7863652,0.76030993
+categorical__catalog_season_Fall,1.6970553,0.722298
+numeric__simulation_week,1.6781368,0.714246
+categorical__current_season_Fall,1.4970709,0.637181
+categorical__gender_Boys,1.4338509,0.61027336
+categorical__articleType_Tops,1.4278978,0.6077396
+categorical__articleType_Casual Shoes,1.211833,0.5157785
+categorical__gender_Men,1.1716169,0.49866173
+categorical__articleType_Backpacks,1.1031694,0.4695292
+categorical__articleType_Sandals,1.0302906,0.4385107
+categorical__gender_Unisex,0.9817923,0.41786888
+categorical__articleType_Tshirts,0.68305594,0.29072118
+categorical__catalog_season_Summer,0.6724943,0.28622594
