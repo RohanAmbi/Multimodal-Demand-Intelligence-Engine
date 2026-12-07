@@ -138,3 +138,7 @@ its metrics and its files.
   recovery checkable. The demand numbers are not claims about a real retailer.
 - Embeddings come from pretrained models used as fixed feature extractors; nothing is fine-tuned.
 - The API serves the demand model only; recovery models are batch jobs.
+
+## Licence
+
+Code: [MIT](LICENSE). The Kaggle Fashion Product Images dataset is not included and keeps its own licence.
